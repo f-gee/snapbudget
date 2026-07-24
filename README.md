@@ -1,20 +1,40 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# AI Budget Tracker
 
-# Run and deploy your AI Studio app
+A personal expense tracking application featuring automated receipt OCR parsing, budget threshold controls, category spend analytics, and personalized AI savings advice.
 
-This contains everything you need to run your app locally.
+## Prerequisites
 
-View your app in AI Studio: https://ai.studio/apps/105afe55-049b-45fd-9eef-75b2c36abc09
+- Node.js (v18 or higher)
+- Gemini API Key (`GEMINI_API_KEY`)
 
-## Run Locally
+## Setup & Running Locally
 
-**Prerequisites:**  Node.js
+### 1. Install Dependencies
+```bash
+npm install
+```
 
+### 2. Configure Environment Variables
+Create a `.env` file in the project root directory and add your Gemini API key:
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### 3. Start Development Server
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Building for Production
+
+### 1. Build the Application
+```bash
+npm run build
+```
+
+### 2. Start Production Server
+```bash
+npm run start
+```
+
