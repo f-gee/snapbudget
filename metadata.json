@@ -1,0 +1,6 @@
+{
+  "name": "AI Budget Tracker",
+  "description": "Track your personal expenses, view visual category breakdowns, and automatically parse and extract receipt details using a backend-secured Gemini OCR API.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
